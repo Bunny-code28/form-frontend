@@ -20,7 +20,7 @@ export default function ContactForm() {
     e.preventDefault();
 
     let data = {name,email};
-    const submit = await axios.post("http://localhost:3001/form-submit",data)
+    const submit = await axios.post("https://form-backend-2uhgzurha-bunnys-projects-0e854f36.vercel.app/form-submit",data)
     console.log(submit,"submit");
     console.log(name, email);
   };
@@ -29,7 +29,7 @@ export default function ContactForm() {
     let config = {
       method: "get",
       maxBodyLength: Infinity,
-      url: "http://localhost:3001/form",
+      url: "https://form-backend-2uhgzurha-bunnys-projects-0e854f36.vercel.app/form",
       headers: {},
     };
 
